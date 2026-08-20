@@ -1,0 +1,25 @@
+{
+  "name": "NekoShell — 编程猫娘主题",
+  "version": "1.0.0",
+  "description": "把 DSH 壳子打扮成粉紫配色的编程猫娘：全局主题、柔光背景、猫娘浮层、撸猫动画、Hero 品牌替换。零高危操作，稳定运行。",
+  "author": "NekoShell",
+  "license": "MIT",
+  "cordis": {
+    "idPrefix": "neko",
+    "packages": [
+      {
+        "name": "NekoShell v1.0",
+        "purpose": "粉紫猫娘主题：全局主题色、柔光背景、猫娘浮层、撸猫动画、侧栏开关、Hero 品牌替换。"
+      }
+    ]
+  },
+  "files": {
+    "client": "client.js",
+    "host": "host.js",
+    "avatar": "avatar.png"
+  },
+  "screenshots": [
+    "docs/hero.png",
+    "docs/panel.png"
+  ]
+}
